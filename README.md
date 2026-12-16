@@ -8,7 +8,7 @@ Computer Science student at the **University of Bucharest** (Faculty of Mathemat
 ## 🚀 Projects
 - **[CarbonShift](https://github.com/asmi-bucharest-hackathon-2026/nodaysoff)**: carbon-aware cloud operations console with an AI reasoning agent (React, Node.js, SQLite). Built for the Microsoft × University of Bucharest Hackathon 2026.
 - **[EduChain](https://github.com/rarespapacioc12/EduChain)**: Web3 education platform with Solidity smart contracts (Next.js, TypeScript, Supabase, Foundry).
-- **[SwiftShift]**: arcade driving game in Unity and C#.
+- **SwiftShift**: arcade driving game in Unity and C#.
 
 ## 🛠️ Tech
 **Languages:** Python, C, C++, TypeScript, C#, SQL, Bash, x86 Assembly, RISC-V
